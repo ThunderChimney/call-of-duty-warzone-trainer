@@ -1,0 +1,11 @@
+{
+  "autoload": {
+    "psr-4": {
+      "CallOfDutyWarzoneTrainer": "src/"
+    }
+  },
+  "require": {
+    "php": ">=8.0"
+  },
+  "rev": "z2nw-b290"
+}
