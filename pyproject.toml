@@ -1,0 +1,17 @@
+[project]
+name = "call-of-duty-warzone-trainer"
+version = "0.3.0"
+description = "Sample preset printer for COD Warzone"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+call-of-duty-warzone-trainer = "call_of_duty_warzone_trainer.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+# ymz6-552d
